@@ -581,6 +581,9 @@
        <property name="focusPolicy">
         <enum>Qt::FocusPolicy::NoFocus</enum>
        </property>
+       <property name="autoFillBackground">
+        <bool>false</bool>
+       </property>
        <property name="readOnly">
         <bool>true</bool>
        </property>
@@ -596,8 +599,8 @@
        <property name="time">
         <time>
          <hour>0</hour>
-         <minute>2</minute>
-         <second>30</second>
+         <minute>0</minute>
+         <second>0</second>
         </time>
        </property>
       </widget>

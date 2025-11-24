@@ -37,9 +37,9 @@
      <colorrole role="Button">
       <brush brushstyle="SolidPattern">
        <color alpha="255">
-        <red>224</red>
-        <green>99</green>
-        <blue>119</blue>
+        <red>255</red>
+        <green>194</green>
+        <blue>204</blue>
        </color>
       </brush>
      </colorrole>
@@ -192,9 +192,9 @@
      <colorrole role="Button">
       <brush brushstyle="SolidPattern">
        <color alpha="255">
-        <red>224</red>
-        <green>99</green>
-        <blue>119</blue>
+        <red>255</red>
+        <green>194</green>
+        <blue>204</blue>
        </color>
       </brush>
      </colorrole>
@@ -347,9 +347,9 @@
      <colorrole role="Button">
       <brush brushstyle="SolidPattern">
        <color alpha="255">
-        <red>224</red>
-        <green>99</green>
-        <blue>119</blue>
+        <red>255</red>
+        <green>194</green>
+        <blue>204</blue>
        </color>
       </brush>
      </colorrole>
@@ -549,6 +549,9 @@
      <family>Arial</family>
      <pointsize>14</pointsize>
     </font>
+   </property>
+   <property name="editTriggers">
+    <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
    </property>
   </widget>
   <widget class="QLabel" name="label_2">

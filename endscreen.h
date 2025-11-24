@@ -4,6 +4,7 @@
 #include <QWidget>
 #include "startmenu.h"
 #include <qstringlistmodel.h>
+#include "infobox.h"
 
 namespace Ui {
 class EndScreen;
@@ -18,6 +19,7 @@ public:
     ~EndScreen();
 private slots:
     void onButtonPress();
+    void onItemDoubleClicked(const QModelIndex &index);
 
 private:
     Ui::EndScreen *ui;
