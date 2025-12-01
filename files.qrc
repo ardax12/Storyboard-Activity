@@ -364,6 +364,7 @@
         <file>examples/beautiful.txt</file>
         <file>examples/because.txt</file>
         <file>examples/best.txt</file>
+        <file>examples/bet_bit.txt</file>
         <file>examples/bit.txt</file>
         <file>examples/born.txt</file>
         <file>examples/building.txt</file>
@@ -393,12 +394,14 @@
         <file>examples/good.txt</file>
         <file>examples/great.txt</file>
         <file>examples/has.txt</file>
+        <file>examples/have_heard.txt</file>
         <file>examples/heard.txt</file>
         <file>examples/heights.txt</file>
         <file>examples/hey.txt</file>
         <file>examples/hi.txt</file>
         <file>examples/highest.txt</file>
         <file>examples/hill.txt</file>
+        <file>examples/hmm_uhhmm.txt</file>
         <file>examples/hot.txt</file>
         <file>examples/houses.txt</file>
         <file>examples/how.txt</file>
@@ -426,6 +429,7 @@
         <file>examples/most.txt</file>
         <file>examples/much.txt</file>
         <file>examples/muir.txt</file>
+        <file>examples/name.txt</file>
         <file>examples/nice.txt</file>
         <file>examples/nicest.txt</file>
         <file>examples/night.txt</file>
@@ -474,6 +478,7 @@
         <file>examples/thing.txt</file>
         <file>examples/things.txt</file>
         <file>examples/thirtieth.txt</file>
+        <file>examples/this.txt</file>
         <file>examples/thousand.txt</file>
         <file>examples/time.txt</file>
         <file>examples/to.txt</file>

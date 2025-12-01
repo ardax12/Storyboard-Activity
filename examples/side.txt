@@ -1,1 +1,2 @@
 The dog is on the left side.
+left or right part

@@ -1,1 +1,2 @@
 I live in the north of the city.
+direction opposite of south

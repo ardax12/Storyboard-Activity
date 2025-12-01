@@ -1,1 +1,2 @@
 The weather is nice today.
+sun, rain, wind, etc.

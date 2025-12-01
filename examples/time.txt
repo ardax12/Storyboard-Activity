@@ -1,1 +1,2 @@
 What time is it?
+hours and minutes; when something happens

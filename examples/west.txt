@@ -1,1 +1,2 @@
 The sun sets in the west.
+direction opposite east

@@ -1,1 +1,2 @@
 It rains a lot in spring.
+it rains = water falls from sky

@@ -43,17 +43,48 @@ InfoBox::InfoBox(QWidget *parent, QString *word)
 
 
     // ----- TEXT -----
+    // Read the whole txt into a QString, then split into example and meaning (first and second lines).
     QString examplePath = ":/new/texts/examples/" + *word + ".txt";
     QFile exampleFile(examplePath);
-    QString example;
+
+    // This QString will contain the entire file contents (including newlines).
+    QString fileContent;
+
+    // Individual values you probably want to use separately:
+    QString exampleLine; // line 1 (example sentence)
+    QString meaningLine; // line 2 (dictionary meaning)
 
     if (exampleFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QTextStream in(&exampleFile);
-        example = in.readLine().trimmed();
+        // Read entire file into a QString
+        fileContent = in.readAll();
         exampleFile.close();
+
+        // Normalize line breaks and split
+        QStringList lines = fileContent.split(QRegularExpression("[\r\n]"), Qt::SkipEmptyParts);
+
+        if (!lines.isEmpty())
+            exampleLine = lines.value(0).trimmed();
+        if (lines.size() > 1)
+            meaningLine = lines.value(1).trimmed();
+
+
+        if (!meaningLine.isEmpty()) {
+            int idx = 0;
+            while (idx < meaningLine.size() && !meaningLine[idx].isLetter())
+                ++idx;
+            if (idx < meaningLine.size()) {
+                meaningLine[idx] = meaningLine[idx].toUpper();
+            }
+        }
     }
 
-    ui->example->setText("Example: " +example);
+    ui->example->setText("Example: " + exampleLine);
+
+    // Or append meaning to the example field:
+    if (!meaningLine.isEmpty()) {
+        ui->meaning->setText("Meaning: " + meaningLine);
+    }
 
     // ----- BUTTON -----
     connect(ui->pushButton, &QPushButton::clicked,
@@ -66,8 +97,6 @@ void InfoBox::onButtonPress() {
     movie->start();  // play animation
     player->play();  // play audio
 }
-
-
 
 InfoBox::~InfoBox()
 {

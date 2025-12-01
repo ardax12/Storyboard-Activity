@@ -1,1 +1,2 @@
 The dog wagged its tail.
+something belonging to “it”
